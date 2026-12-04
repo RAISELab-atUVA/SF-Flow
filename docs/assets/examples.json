@@ -1,0 +1,93 @@
+[
+  {
+    "example": "xct_microstructure",
+    "dataset": "XCT Concrete",
+    "sample_index": 16,
+    "label_colors": {
+      "1": "#223B50",
+      "2": "#98AAB8",
+      "3": "#EDBD6C"
+    },
+    "display_range": [
+      0,
+      255
+    ],
+    "files": {
+      "label": {
+        "file": "xct_microstructure_label.png",
+        "original": "/bigtemp/wjq8vw/XCT/Datasets/New_XCT/segmented_inside_ring/simulated/256x256/test_500/label/01551_y5888_x2304.png",
+        "sha256": "bc6f9a5b5f61c0d75c8fdc391dfd1e200266fd03853a04539d61a0437a7f1ebc"
+      },
+      "sf_flow": {
+        "file": "xct_microstructure_sf_flow.png",
+        "original": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring/256x256/spectral_projection_mmd_paired_sweep_sim500_step00140000_ema_sigma1_c0p06_iter50/sim_test500/b8_eps0p01_t0p30_1p00/with_terminal/images/sample_000016.png",
+        "sha256": "f8c03f9460cb4911db1e9952812e28f2d1cd35b847f157f333cad0c650b8da4a"
+      },
+      "real": {
+        "file": "xct_microstructure_real.png",
+        "original": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring/256x256/fid_real_reference_max10k_uint8/real_00016.png",
+        "sha256": "844f330ae62b4a86a663b194a41a6499e81e2f0d912b1bb91ee731997b877bb9"
+      }
+    }
+  },
+  {
+    "example": "xct_metal",
+    "dataset": "XCT Metal AM",
+    "sample_index": 124,
+    "label_colors": {
+      "0": "#223B50",
+      "1": "#EDBD6C"
+    },
+    "display_range": [
+      90.0,
+      200.0
+    ],
+    "files": {
+      "label": {
+        "file": "xct_metal_label.png",
+        "original": "/bigtemp/wjq8vw/XCT/Datasets/XCT_metalAM/Crop256/trainC_split/test_504/000261.png",
+        "sha256": "260dfb231b6576354b9c91d25a47565fdb90fff86b1d2a4c6cc053562159d37d"
+      },
+      "sf_flow": {
+        "file": "xct_metal_sf_flow.png",
+        "original": "/p/genai4sci/XCT/experiments/XCT_metalAM/Crop256/XCT_metalAM_256_FlowMatching_200k/spectral_mmd500_original_gamma_sweep_step00090000_ema_b8_sigma1_c0p06_t0p30_1p00_iter50_v2/gamma0p1/with_terminal/images/sample_000124.png",
+        "sha256": "b234a1bd6654db45208ba1e7ffaa79136dcc6185ecca24352bc0303f0fd1f9e6"
+      },
+      "real": {
+        "file": "xct_metal_real.png",
+        "original": "/bigtemp/wjq8vw/XCT/Datasets/XCT_metalAM/Crop256/trainB/007226.png",
+        "sha256": "f4abcc8154a962c6d701b0944fabe0f2f4abd7a4867c754a85943038be9077a0"
+      }
+    }
+  },
+  {
+    "example": "microct_powder",
+    "dataset": "MicroCT Powder",
+    "sample_index": 445,
+    "label_colors": {
+      "0": "#223B50",
+      "1": "#EDBD6C"
+    },
+    "display_range": [
+      0.0,
+      60.0
+    ],
+    "files": {
+      "label": {
+        "file": "microct_powder_label.png",
+        "original": "/bigtemp/wjq8vw/XCT/Datasets/MicroCT_PowderData/Crop256/trainC_split/test_510/002448.png",
+        "sha256": "ba89f4183f728751e5cda9602108efb8299b0cec7a3500682dd5e731aa5cf9e2"
+      },
+      "sf_flow": {
+        "file": "microct_powder_sf_flow.png",
+        "original": "/p/genai4sci/XCT/experiments/MicroCT_PowderData/Crop256/MicroCT_PowderData_256_FlowMatching_200k/spectral_mmd500_original_gamma_sweep_step00055000_ema_b8_sigma1_c0p06_t0p30_1p00_iter50_v2/gamma0p1/with_terminal/images/sample_000445.png",
+        "sha256": "0cb8451bb0ab7aa84e21df19cb9e66d49f520cb7aa3b32b19a885a7bcfad7884"
+      },
+      "real": {
+        "file": "microct_powder_real.png",
+        "original": "/bigtemp/wjq8vw/XCT/Datasets/MicroCT_PowderData/Crop256/trainB/008065.png",
+        "sha256": "9eebc11c46190f3f102005eb2a99eb5b1c0ed5ff1ffece36d1336093e238e50b"
+      }
+    }
+  }
+]

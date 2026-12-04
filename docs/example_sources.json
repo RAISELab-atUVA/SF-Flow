@@ -1,0 +1,45 @@
+{
+  "xct_microstructure": {
+    "original_args": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring/256x256/spectral_projection_mmd_paired_sweep_sim500_step00140000_ema_sigma1_c0p06_iter50/sim_test500/b8_eps0p01_t0p30_1p00/with_terminal/sample_constrained_spectral_guidance_args.json",
+    "checkpoint": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring/256x256/checkpoints/step_00140000.pt",
+    "labels": "/bigtemp/wjq8vw/XCT/Datasets/New_XCT/segmented_inside_ring/simulated/256x256/test_500/label",
+    "mmd_cache": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring/256x256/spectral_projection_mmd_paired_sweep_sim500_step00140000_ema_sigma1_c0p06_iter50/calibration/mmd_reference_b8.pt",
+    "archive_run": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring/256x256/spectral_projection_mmd_paired_sweep_sim500_step00140000_ema_sigma1_c0p06_iter50/sim_test500/b8_eps0p01_t0p30_1p00/with_terminal",
+    "paper_args": "tests/fixtures/xct_microstructure_sampling_args.json",
+    "config": "xct_microstructure/config.json"
+  },
+  "xct_metal": {
+    "original_args": "/p/genai4sci/XCT/experiments/XCT_metalAM/Crop256/XCT_metalAM_256_FlowMatching_200k/spectral_mmd500_original_gamma_sweep_step00090000_ema_b8_sigma1_c0p06_t0p30_1p00_iter50_v2/gamma0p1/with_terminal/sample_constrained_spectral_guidance_args.json",
+    "checkpoint": "/p/genai4sci/XCT/experiments/XCT_metalAM/Crop256/XCT_metalAM_256_FlowMatching_200k/checkpoints/step_00090000.pt",
+    "labels": "/bigtemp/wjq8vw/XCT/Datasets/XCT_metalAM/Crop256/trainC_split/test_504",
+    "mmd_cache": "/p/genai4sci/XCT/experiments/XCT_metalAM/Crop256/XCT_metalAM_256_FlowMatching_200k/spectral_mmd500_original_gamma_sweep_step00090000_ema_b8_sigma1_c0p06_t0p30_1p00_iter50_v2/calibration/mmd_reference.pt",
+    "archive_run": "/p/genai4sci/XCT/experiments/XCT_metalAM/Crop256/XCT_metalAM_256_FlowMatching_200k/spectral_mmd500_original_gamma_sweep_step00090000_ema_b8_sigma1_c0p06_t0p30_1p00_iter50_v2/gamma0p1/with_terminal",
+    "paper_args": "tests/fixtures/xct_metal_sampling_args.json",
+    "config": "xct_metal/config.json"
+  },
+  "microct_powder": {
+    "original_args": "/p/genai4sci/XCT/experiments/MicroCT_PowderData/Crop256/MicroCT_PowderData_256_FlowMatching_200k/spectral_mmd500_original_gamma_sweep_step00055000_ema_b8_sigma1_c0p06_t0p30_1p00_iter50_v2/gamma0p1/with_terminal/sample_constrained_spectral_guidance_args.json",
+    "checkpoint": "/p/genai4sci/XCT/experiments/MicroCT_PowderData/Crop256/MicroCT_PowderData_256_FlowMatching_200k/checkpoints/step_00055000.pt",
+    "labels": "/bigtemp/wjq8vw/XCT/Datasets/MicroCT_PowderData/Crop256/trainC_split/test_510",
+    "mmd_cache": "/p/genai4sci/XCT/experiments/MicroCT_PowderData/Crop256/MicroCT_PowderData_256_FlowMatching_200k/spectral_mmd500_original_gamma_sweep_step00055000_ema_b8_sigma1_c0p06_t0p30_1p00_iter50_v2/calibration/mmd_reference.pt",
+    "archive_run": "/p/genai4sci/XCT/experiments/MicroCT_PowderData/Crop256/MicroCT_PowderData_256_FlowMatching_200k/spectral_mmd500_original_gamma_sweep_step00055000_ema_b8_sigma1_c0p06_t0p30_1p00_iter50_v2/gamma0p1/with_terminal",
+    "paper_args": "tests/fixtures/microct_powder_sampling_args.json",
+    "config": "microct_powder/config.json"
+  },
+  "xct_microstructure_512": {
+    "config": "xct_microstructure/config_512.json",
+    "paper_args": "tests/fixtures/xct_microstructure_512_sampling_args.json",
+    "checkpoint": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring_b64_batch16/512x512/checkpoints/step_00095000.pt",
+    "labels": "/bigtemp/wjq8vw/XCT/Datasets/New_XCT/segmented_inside_ring/simulated/512x512/test_500/label",
+    "mmd_cache": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring_b64_batch16/512x512/sf_flow_sim500_step00095000_raw_b8_seed123/calibration/mmd_reference.pt",
+    "archive_run": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring_b64_batch16/512x512/sf_flow_sim500_step00095000_raw_b8_seed123/gamma1p25/with_terminal"
+  },
+  "xct_microstructure_1024": {
+    "config": "xct_microstructure/config_1024.json",
+    "paper_args": "tests/fixtures/xct_microstructure_1024_sampling_args.json",
+    "checkpoint": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring_b64_batch16/1024x1024_shifted/checkpoints/step_00080000.pt",
+    "labels": "/bigtemp/wjq8vw/XCT/Datasets/New_XCT/segmented_inside_ring/simulated/1024x1024_shifted/test_500/label",
+    "mmd_cache": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring_b64_batch16/1024x1024_shifted/sf_flow_sim500_step00080000_ema_b8_seed123/calibration/mmd_reference.pt",
+    "archive_run": "/p/genai4sci/XCT/experiments/New_XCT/flow_matching_real_inside_ring_b64_batch16/1024x1024_shifted/sf_flow_sim500_step00080000_ema_b8_seed123/gamma1p25/with_terminal"
+  }
+}

@@ -1,0 +1,11 @@
+# Install a matching PyTorch/torchvision build for your CUDA or CPU environment first.
+# Current validation environment: torch 2.10.0, torchvision 0.25.0, Python 3.12.
+torch>=2.6
+torchvision>=0.21
+numpy>=1.26
+scipy>=1.11
+Pillow>=10
+tqdm>=4.66
+torchmetrics>=1.8
+scikit-image>=0.22
+matplotlib>=3.8

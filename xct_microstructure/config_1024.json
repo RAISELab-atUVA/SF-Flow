@@ -1,0 +1,79 @@
+{
+  "name": "xct_microstructure_1024",
+  "description": "Higher-resolution synchrotron concrete, Table 2 selected SF-Flow configuration.",
+  "paths": {
+    "checkpoint": "checkpoints/xct_microstructure_1024/step_00080000.pt",
+    "labels": "data/xct_microstructure_1024/labels",
+    "mmd_cache": "checkpoints/xct_microstructure_1024/mmd_reference.pt",
+    "real_reference": "data/xct_microstructure_1024/real_mmd",
+    "real_evaluation": "data/xct_microstructure_1024/real_fid",
+    "training_images": "data/xct_microstructure_1024/real_train",
+    "output": "outputs/xct_microstructure_1024"
+  },
+  "phases": {
+    "names": [
+      "pore",
+      "paste",
+      "main_structure"
+    ],
+    "values": [
+      1,
+      2,
+      3
+    ],
+    "means": [
+      0.4464753971,
+      0.5916704848,
+      0.6534107328
+    ],
+    "stds": [
+      0.0417745098,
+      0.0248023529,
+      0.0224180392
+    ]
+  },
+  "sampling": {
+    "image_size": 1024,
+    "num_samples": 500,
+    "batch_size": 8,
+    "steps": 80,
+    "seed": 123,
+    "use_ema": true,
+    "cpu_noise": true,
+    "random_labels": false,
+    "label_seed": 123,
+    "epsilon_start": 0.08,
+    "epsilon_final": 0.02,
+    "gamma": 1.25,
+    "cutoff": 0.06,
+    "transition": 0.01,
+    "start_t": 0.3,
+    "end_t": 1.0,
+    "project_every": 2,
+    "target_sigma": 1.0,
+    "iterations": 50,
+    "primal_lr": 0.01,
+    "dual_lr": 0.2,
+    "distance_scale": 0.1,
+    "feature_batch_size": 1,
+    "terminal": true,
+    "history": "paired"
+  },
+  "training": {
+    "batch_size": 16,
+    "max_steps": 200000,
+    "base_channels": 64,
+    "channel_mults": "1,2,4,4",
+    "num_res_blocks": 2,
+    "lr": 0.0002,
+    "min_lr": 2e-05,
+    "warmup_steps": 1000,
+    "val_split": 0.05,
+    "num_workers": 4,
+    "save_every": 5000,
+    "sample_every": 2500,
+    "validate_every": 1,
+    "seed": 42,
+    "amp": true
+  }
+}

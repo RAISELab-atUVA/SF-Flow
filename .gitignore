@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+runs/
+data/
+checkpoints/
+*.egg-info/
+tests/
+conftest.py
+pytest.ini
+requirements-dev.txt
+/tools/

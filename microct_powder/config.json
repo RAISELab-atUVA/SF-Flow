@@ -1,0 +1,75 @@
+{
+  "name": "MicroCT Powder",
+  "description": "Example using the standard paper sampling settings. Paths and data must be supplied locally.",
+  "paths": {
+    "checkpoint": "checkpoints/microct_powder/step_00055000.pt",
+    "labels": "data/microct_powder/labels",
+    "mmd_cache": "checkpoints/microct_powder/mmd_reference.pt",
+    "real_reference": "data/microct_powder/real_mmd",
+    "real_evaluation": "data/microct_powder/real_fid",
+    "training_images": "data/microct_powder/real_train",
+    "output": "outputs/microct_powder"
+  },
+  "phases": {
+    "names": [
+      "background",
+      "powder"
+    ],
+    "values": [
+      0,
+      1
+    ],
+    "means": [
+      0.08483365268063393,
+      0.15946966917492084
+    ],
+    "stds": [
+      0.027557995041640516,
+      0.028127007326505558
+    ]
+  },
+  "sampling": {
+    "image_size": 256,
+    "num_samples": 500,
+    "batch_size": 8,
+    "steps": 80,
+    "seed": 123,
+    "use_ema": true,
+    "cpu_noise": true,
+    "random_labels": true,
+    "label_seed": 123,
+    "epsilon_start": 0.08,
+    "epsilon_final": 0.02,
+    "gamma": 0.1,
+    "cutoff": 0.06,
+    "transition": 0.01,
+    "start_t": 0.3,
+    "end_t": 1.0,
+    "project_every": 2,
+    "target_sigma": 1.0,
+    "iterations": 50,
+    "primal_lr": 0.01,
+    "dual_lr": 0.2,
+    "distance_scale": 0.1,
+    "feature_batch_size": 8,
+    "terminal": true,
+    "history": "paired"
+  },
+  "training": {
+    "batch_size": 16,
+    "max_steps": 200000,
+    "base_channels": 64,
+    "channel_mults": "1,2,4,4",
+    "num_res_blocks": 2,
+    "lr": 0.0002,
+    "min_lr": 2e-05,
+    "warmup_steps": 1000,
+    "val_split": 0.05,
+    "num_workers": 4,
+    "save_every": 5000,
+    "sample_every": 2500,
+    "validate_every": 1,
+    "seed": 42,
+    "amp": true
+  }
+}
